@@ -1,0 +1,232 @@
+/* reset & box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ── Top bar ── */
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+}
+
+.logo-main {
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.logo-sub {
+    font-size: .75rem;
+    letter-spacing: .2rem;
+    margin-top: -4px;
+}
+
+.fixed-nav .icon-button {
+    margin-left: 1rem;
+    display: inline-block;
+}
+
+.fixed-nav svg {
+    stroke: #000;
+}
+
+/* ── Dashboard layout ── */
+.dashboard-container {
+    display: flex;
+    margin-top: 4rem;
+    /* leave space for top-bar */
+    min-height: calc(100vh - 4rem - 4rem);
+    /* minus top & bottom nav */
+}
+
+.dashboard-menu {
+    width: 220px;
+    border-right: 1px solid #eee;
+    padding: 2rem;
+}
+
+.dashboard-menu ul {
+    list-style: none;
+}
+
+.dashboard-menu li + li {
+    margin-top: 1rem;
+}
+
+.dashboard-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: .9rem;
+}
+
+.dashboard-content {
+    flex: 1;
+    padding: 2rem;
+}
+
+.dashboard-content h1 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.dashboard-content section + section {
+    margin-top: 2rem;
+}
+
+/* ── Info Section ── */
+.info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.welcome-block h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: .5rem;
+}
+
+.wishlist-link {
+    display: inline-block;
+    font-size: .9rem;
+    text-decoration: none;
+    color: #111;
+    font-weight: 600;
+}
+
+.wishlist-sub {
+    font-size: .85rem;
+    font-style: italic;
+    color: #555;
+    margin-top: .25rem;
+}
+
+.section-block {
+    margin-top: 2rem;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-header h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.view-all {
+    font-size: .8rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #111;
+}
+
+.empty-state {
+    margin: .5rem 0;
+    font-size: .9rem;
+    color: #555;
+}
+
+.address-box {
+    position: relative;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    margin-top: .75rem;
+}
+
+.address-header {
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .05em;
+    margin-bottom: .5rem;
+    color: #111;
+}
+
+.address-content {
+    font-size: .9rem;
+    line-height: 1.4;
+    color: #333;
+}
+
+.edit-link {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: .75rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #111;
+}
+
+/* ── Bottom Floating Nav ── */
+.bottom-nav {
+    position: fixed;
+    bottom: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 2.5rem;
+    z-index: 100;
+}
+
+.bn-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.bn-btn.sm {
+    width: 48px;
+    height: 48px;
+}
+
+.bn-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 10px 16px rgba(0, 0, 0, 0.15);
+}
+
+.bn-btn .feather {
+    width: 24px;
+    height: 24px;
+    stroke: #333;
+    stroke-width: 2;
+    fill: none;
+}
+
+/* ensure page has room for bottom nav */
+body {
+    padding-bottom: 4.5rem;
+}
+
+.dashboard-container {
+    /* dating settings mo… */
+    display: flex;
+    /* palipatin ang top margin na pwede mong i-adjust kung mabigay ng espasyo sa top-bar */
+    margin: 4rem auto 0;
+    /* limitahan ang lapad at i-center */
+    max-width: 1700px;
+    /* maliit na padding sa gilid para di siksikan ang content */
+    padding: 0 1rem;
+    /* compute height (top-bar 4rem + bottom-nav 4rem) */
+    min-height: calc(100vh - 4rem - 4rem);
+}
+
